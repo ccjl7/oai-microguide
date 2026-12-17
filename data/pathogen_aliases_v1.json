@@ -1,0 +1,171 @@
+[
+  {
+    "pathogen_id": "sa",
+    "canonical_name_zh": "金黄色葡萄球菌",
+    "canonical_name_en": "Staphylococcus aureus",
+    "aliases": [
+      "金葡菌",
+      "金葡",
+      "S. aureus",
+      "Staph aureus",
+      "SA"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": true,
+    "available_phenotypes": [
+      "mssa",
+      "mrsa",
+      "unknown"
+    ],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "mssa",
+    "canonical_name_zh": "甲氧西林敏感金黄色葡萄球菌",
+    "canonical_name_en": "MSSA",
+    "aliases": [
+      "Methicillin susceptible Staphylococcus aureus",
+      "敏感金葡菌",
+      "甲氧西林敏感"
+    ],
+    "category": "resistance_phenotype",
+    "parent_pathogen_id": "sa",
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "mrsa",
+    "canonical_name_zh": "甲氧西林耐药金黄色葡萄球菌",
+    "canonical_name_en": "MRSA",
+    "aliases": [
+      "Methicillin resistant Staphylococcus aureus",
+      "耐药金葡菌",
+      "甲氧西林耐药",
+      "甲氧西林耐药金黄色葡萄球菌"
+    ],
+    "category": "resistance_phenotype",
+    "parent_pathogen_id": "sa",
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "spy",
+    "canonical_name_zh": "化脓性链球菌",
+    "canonical_name_en": "Streptococcus pyogenes",
+    "aliases": [
+      "GAS",
+      "S. pyogenes",
+      "A组链球菌"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "spn",
+    "canonical_name_zh": "肺炎链球菌",
+    "canonical_name_en": "Streptococcus pneumoniae",
+    "aliases": [
+      "S. pneumoniae",
+      "pneumococcus",
+      "SPN"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "kk",
+    "canonical_name_zh": "金氏金氏菌",
+    "canonical_name_en": "Kingella kingae",
+    "aliases": [
+      "金格菌",
+      "Kingella",
+      "K. kingae",
+      "KK",
+      "金氏金氏菌",
+      "金格杆菌",
+      "金氏金格菌"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "https://loinc.org/LP121195-4"
+  },
+  {
+    "pathogen_id": "hi",
+    "canonical_name_zh": "流感嗜血杆菌",
+    "canonical_name_en": "Haemophilus influenzae",
+    "aliases": [
+      "H. influenzae"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "sal",
+    "canonical_name_zh": "沙门菌属",
+    "canonical_name_en": "Salmonella spp.",
+    "aliases": [
+      "Salmonella",
+      "沙门菌",
+      "沙门氏菌"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "ec",
+    "canonical_name_zh": "大肠埃希菌",
+    "canonical_name_en": "Escherichia coli",
+    "aliases": [
+      "大肠杆菌",
+      "E. coli"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "fn",
+    "canonical_name_zh": "具核梭杆菌",
+    "canonical_name_en": "Fusobacterium nucleatum",
+    "aliases": [
+      "F. nucleatum"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  },
+  {
+    "pathogen_id": "hp",
+    "canonical_name_zh": "副流感嗜血杆菌",
+    "canonical_name_en": "Haemophilus parainfluenzae",
+    "aliases": [
+      "H. parainfluenzae"
+    ],
+    "category": "bacteria",
+    "parent_pathogen_id": null,
+    "phenotype_required": false,
+    "available_phenotypes": [],
+    "naming_reference": "既有已登记中英文名称及本轮用户确认别名；仅用于检索，不产生治疗建议"
+  }
+]
