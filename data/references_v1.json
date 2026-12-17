@@ -1074,7 +1074,8 @@
       "journal_publication_year": 2021,
       "doi": "10.1093/jpids/piab027",
       "publisher_url": "https://academic.oup.com/jpids/article/10/8/801/6338658",
-      "locator": "V/VIII/X；Table3 p21、Table4 p25、内部Table5 p26（advance-article PDF）"
+      "locator": "V/VIII/X；Table3 p21、Table4 p25、内部Table5 p26（advance-article PDF）",
+      "population_scope": "来源适用人群：北美其他方面健康的1月龄至<18岁儿童；不涵盖新生儿。4–8周婴儿及早产儿的适用须按Introduction核对；原文另注明早产儿感染时矫正年龄超过44–48周。不涵盖真菌/分枝杆菌、开放性损伤或装置相关骨感染（原文Introduction段213）。"
     },
     {
       "id": "idsa23",
@@ -1091,7 +1092,8 @@
       "journal_publication_year": 2024,
       "doi": "10.1093/jpids/piad089",
       "publisher_url": "https://academic.oup.com/jpids/article/13/1/1/7371295",
-      "locator": "V/IX/XI；Table4 pp33–34；正文段479"
+      "locator": "V/IX/XI；Table4 pp33–34；正文段479",
+      "population_scope": "来源适用人群：北美其他方面健康的1月龄至17岁儿童；不涵盖新生儿，罕见病原体另参专门资料。合并骨髓炎须同时查阅骨髓炎指南，不能仅沿用单纯关节炎条目（原文Introduction段225）。"
     },
     {
       "id": "china22",
@@ -1174,5 +1176,5 @@
       "notice": "2024勘误修正表5左氧氟沙星年龄组剂量及表7证据符号；不改写表4药物选择。本站不展示个体化剂量。"
     }
   ],
-  "asset_release": "1.0.1"
+  "asset_release": "1.0.2"
 }
